@@ -1,12 +1,12 @@
 import React from 'react';
 import Nav from '../Component/Nav';
 import HeroArea from '../Component/HeroArea';
-import { NavLink, useLoaderData } from 'react-router';
 import SingleAppsData from '../Component/SingleAppsData';
 import useApps from '../Hooks/useCustomHook';
+import { NavLink } from 'react-router';
 
 const Home = () => {
-const {apps,loading,error}=useApps()
+const {apps}=useApps() //,loading,error
 console.log(apps)
 const DisplayApps=apps.slice(0-8)
     
