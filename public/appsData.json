@@ -1,0 +1,542 @@
+[
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "PhotoMaster",
+    "companyName": "PixelWorks Inc.",
+    "id": 1,
+    "description": "An advanced photo editing app with AI tools.",
+    "size": 45,
+    "reviews": 3200,
+    "ratingAvg": 4.6,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 1480 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "TaskFlow",
+    "companyName": "FlowSoft LLC",
+    "id": 2,
+    "description": "Organize your day with smart task suggestions.",
+    "size": 30,
+    "reviews": 2100,
+    "ratingAvg": 4.3,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 920 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "FitBuddy",
+    "companyName": "HealthWave",
+    "id": 3,
+    "description": "Your personal fitness tracker and health coach.",
+    "size": 55,
+    "reviews": 5000,
+    "ratingAvg": 4.8,
+    "downloads": 2500000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 3850 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "MindSpace",
+    "companyName": "CognitiveApps",
+    "id": 4,
+    "description": "Meditation and mindfulness daily guide.",
+    "size": 25,
+    "reviews": 1500,
+    "ratingAvg": 4.4,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 520 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "LearnLang",
+    "companyName": "Edutech Labs",
+    "id": 5,
+    "description": "Interactive language learning app.",
+    "size": 60,
+    "reviews": 4300,
+    "ratingAvg": 4.7,
+    "downloads": 2100000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 2600 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "BudgetEase",
+    "companyName": "FinanceGen",
+    "id": 6,
+    "description": "Track expenses and manage budgets.",
+    "size": 28,
+    "reviews": 2700,
+    "ratingAvg": 4.5,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1360 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "WeatherWise",
+    "companyName": "SkyNet Services",
+    "id": 7,
+    "description": "Real-time weather forecasts & alerts.",
+    "size": 35,
+    "reviews": 3800,
+    "ratingAvg": 4.6,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 2120 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "TravelPro",
+    "companyName": "WanderWorks",
+    "id": 8,
+    "description": "Plan trips, book hotels & itineraries.",
+    "size": 70,
+    "reviews": 4600,
+    "ratingAvg": 4.7,
+    "downloads": 2200000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1300 },
+      { "name": "5 star", "count": 2676 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "CookBook",
+    "companyName": "Foodie Tech",
+    "id": 9,
+    "description": "Recipes, meal planner & grocery list.",
+    "size": 40,
+    "reviews": 3100,
+    "ratingAvg": 4.5,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1780 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "NewsFlash",
+    "companyName": "GlobalPress",
+    "id": 10,
+    "description": "Get latest news, trending stories.",
+    "size": 22,
+    "reviews": 2400,
+    "ratingAvg": 4.2,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1060 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "MusicMax",
+    "companyName": "MelodyLabs",
+    "id": 11,
+    "description": "Stream music & discover new tracks.",
+    "size": 65,
+    "reviews": 5500,
+    "ratingAvg": 4.8,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 4260 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "ChatLink",
+    "companyName": "TalkTech",
+    "id": 12,
+    "description": "Secure messaging & voice calls.",
+    "size": 50,
+    "reviews": 4200,
+    "ratingAvg": 4.6,
+    "downloads": 1800000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 2660 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "BookShelf",
+    "companyName": "ReadMore Ltd.",
+    "id": 13,
+    "description": "E-books, audiobooks & library.",
+    "size": 48,
+    "reviews": 2800,
+    "ratingAvg": 4.4,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1520 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "SleepWell",
+    "companyName": "RestfulTech",
+    "id": 14,
+    "description": "Sleep tracking & guided sounds.",
+    "size": 27,
+    "reviews": 2000,
+    "ratingAvg": 4.3,
+    "downloads": 650000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 340 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 940 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "GameSphere",
+    "companyName": "FunPlay Studios",
+    "id": 15,
+    "description": "Casual games collection & tournaments.",
+    "size": 120,
+    "reviews": 7000,
+    "ratingAvg": 4.9,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 5960 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "ArtSketch",
+    "companyName": "DesignFlow",
+    "id": 16,
+    "description": "Sketching & drawing tools for artists.",
+    "size": 50,
+    "reviews": 2600,
+    "ratingAvg": 4.5,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1570 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "TranslateNow",
+    "companyName": "LinguaTech",
+    "id": 17,
+    "description": "Instant camera & voice translation.",
+    "size": 34,
+    "reviews": 3300,
+    "ratingAvg": 4.4,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1910 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "MapGuide",
+    "companyName": "GeoNavigate Inc.",
+    "id": 18,
+    "description": "Offline maps & navigation for travelers.",
+    "size": 80,
+    "reviews": 3900,
+    "ratingAvg": 4.6,
+    "downloads": 1400000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 2320 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "SafeVault",
+    "companyName": "SecureSoft",
+    "id": 19,
+    "description": "Password manager & secure storage.",
+    "size": 38,
+    "reviews": 2500,
+    "ratingAvg": 4.4,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1280 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "QRScanner",
+    "companyName": "ScanTech",
+    "id": 20,
+    "description": "Scan QR & barcodes instantly.",
+    "size": 15,
+    "reviews": 1800,
+    "ratingAvg": 4.1,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 740 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "LanguageKid",
+    "companyName": "KidLearn",
+    "id": 21,
+    "description": "Language learning for children.",
+    "size": 50,
+    "reviews": 2200,
+    "ratingAvg": 4.3,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1090 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "ExpenseTrack",
+    "companyName": "MoneyWise",
+    "id": 22,
+    "description": "Track and categorize your spendings.",
+    "size": 30,
+    "reviews": 2600,
+    "ratingAvg": 4.2,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1170 }
+    ]
+  },
+  {
+    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "title": "DietPlanner",
+    "companyName": "NutriTech",
+    "id": 23,
+    "description": "Personal diet & meal tracking app.",
+    "size": 42,
+    "reviews": 3000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1630 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "PhotoFilter",
+    "companyName": "PicMagic",
+    "id": 24,
+    "description": "Apply filters, effects & overlays.",
+    "size": 28,
+    "reviews": 2700,
+    "ratingAvg": 4.4,
+    "downloads": 850000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1300 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "StockWatch",
+    "companyName": "InvestPro",
+    "id": 25,
+    "description": "Real-time stock quotes & news.",
+    "size": 33,
+    "reviews": 2900,
+    "ratingAvg": 4.3,
+    "downloads": 950000,
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1490 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "LanguagePro",
+    "companyName": "LinguaX",
+    "id": 26,
+    "description": "Advanced language learning & grammar tools.",
+    "size": 55,
+    "reviews": 3400,
+    "ratingAvg": 4.5,
+    "downloads": 1100000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 1000 },
+      { "name": "5 star", "count": 1920 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "DocScanner",
+    "companyName": "ScanPlus",
+    "id": 27,
+    "description": "Scan documents and export as PDF.",
+    "size": 20,
+    "reviews": 2300,
+    "ratingAvg": 4.2,
+    "downloads": 700000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1120 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "HabitTrack",
+    "companyName": "BetterYou",
+    "id": 28,
+    "description": "Build and maintain good habits.",
+    "size": 18,
+    "reviews": 3200,
+    "ratingAvg": 4.3,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 1780 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "VideoEdit",
+    "companyName": "MovieLab",
+    "id": 29,
+    "description": "Trim, merge & add effects to videos.",
+    "size": 75,
+    "reviews": 4800,
+    "ratingAvg": 4.7,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 3230 }
+    ]
+  },
+  {
+    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "title": "NewsDigest",
+    "companyName": "Briefly",
+    "id": 30,
+    "description": "Get news summary in 5 minutes.",
+    "size": 26,
+    "reviews": 2600,
+    "ratingAvg": 4.2,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 140 },
+      { "name": "3 star", "count": 320 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1360 }
+    ]
+  }
+]
