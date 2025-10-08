@@ -1,9 +1,12 @@
-import React from 'react';
+import React, { useState } from 'react';
 import useApps from '../Hooks/useCustomHook';
 import SingleAppsData from '../Component/SingleAppsData';
 
 const Apps = () => {
     const {apps}=useApps()
+    const [search,setSearch]=useState('')
+    const rulsofSearch=search.trim().toLocaleLowerCase()
+    const searchedApps=rulsofSearch? apps.filter(app =>app.title.toLocaleLowerCase().includes(rulsofSearch)):apps
     return (
         <div className='w-10/12 mx-auto'>
 
@@ -15,8 +18,14 @@ const Apps = () => {
 
             <div className='my-2 flex justify-between items-center'>
 
-                <h1 className=' font-bold'>Apps Found ({apps.length})</h1>
-                <input placeholder='Search Apps' type="search" name="" id="" />
+                <h1 className=' font-bold'>Apps Found ({searchedApps.length})</h1>
+
+
+               <label className='input'>
+                 <input
+                  value={search}
+                  onChange={(e)=> setSearch(e.target.value)} placeholder='Search Apps' type="search" name="" id="" />
+               </label>
 
 
             </div>
@@ -26,7 +35,7 @@ const Apps = () => {
             
           <div  className='gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
                 {
-            apps.map((app)=> <SingleAppsData app={app}></SingleAppsData> )
+            searchedApps.map((app)=> <SingleAppsData app={app}></SingleAppsData> )
             }
             </div>
         </div>

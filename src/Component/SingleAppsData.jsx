@@ -1,8 +1,12 @@
 import React from 'react';
+import { NavLink } from 'react-router';
+
 
 const SingleAppsData = ({app}) => {
-    const {title,ratingAvg,downloads}=app
+    const {title,ratingAvg,downloads,id}=app
     return (
+
+      <NavLink to={`/drescription/${id}`}>
         <div>
     <div>
     <div className=" card bg-base-100 hover:scale-105 transition ease-in-out  shadow-sm">
@@ -23,6 +27,8 @@ const SingleAppsData = ({app}) => {
 </div>
         </div>
         </div>
+      </NavLink>
+      
     );
 };
 

@@ -4,6 +4,7 @@ import Apps from "../Pages/Apps";
 import MainLayouts from "../Layouts/MainLayouts";
 import Installation from "../Pages/Installation";
 import ErrorPages from "../Pages/ErrorPages";
+import Drescription from "../Pages/Drescription";
 
 const router=createBrowserRouter([
 
@@ -13,7 +14,7 @@ const router=createBrowserRouter([
     children:[
     {
         index: true,
-        loader: () => fetch("/appsData.json"),
+        // loader: () => fetch("/appsData.json"),
         Component: Home
       },
       {
@@ -29,6 +30,11 @@ const router=createBrowserRouter([
     {
         path:'/installation',
         Component:Installation 
+    },
+    {
+
+        path:'/drescription/:id',
+        Component: Drescription
     },
     {
         path:'*',
