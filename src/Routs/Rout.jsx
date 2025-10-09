@@ -5,6 +5,7 @@ import MainLayouts from "../Layouts/MainLayouts";
 import Installation from "../Pages/Installation";
 import ErrorPages from "../Pages/ErrorPages";
 import Drescription from "../Pages/Drescription";
+import AppError from "../Pages/AppError";
 
 const router=createBrowserRouter([
 

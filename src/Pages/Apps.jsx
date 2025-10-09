@@ -1,14 +1,18 @@
 import React, { useState } from 'react';
 import useApps from '../Hooks/useCustomHook';
 import SingleAppsData from '../Component/SingleAppsData';
+import AppError from './AppError';
 
 const Apps = () => {
     const {apps}=useApps()
     const [search,setSearch]=useState('')
     const rulsofSearch=search.trim().toLocaleLowerCase()
     const searchedApps=rulsofSearch? apps.filter(app =>app.title.toLocaleLowerCase().includes(rulsofSearch)):apps
-
     console.log(searchedApps)
+
+
+    if(searchedApps === "nul") return <AppError></AppError>
+
     return (
         <div className='w-10/12 mx-auto'>
 
@@ -36,9 +40,7 @@ const Apps = () => {
 
             
           <div  className='gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
-                {
-            searchedApps.map((app)=> <SingleAppsData app={app}></SingleAppsData> )
-            }
+                { searchedApps.map((app)=> <SingleAppsData app={app}></SingleAppsData> ) }
             </div>
         </div>
     );

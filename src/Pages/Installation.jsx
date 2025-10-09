@@ -90,7 +90,7 @@ const Installation = () => {
 
 
                 {
-                    sortedFunction.map(a => <Installcard handleremoveFromLocalStorage={handleremoveFromLocalStorage}  a={a}></Installcard> )
+                    sortedFunction.map(a => <Installcard key={a.id} handleremoveFromLocalStorage={handleremoveFromLocalStorage}  a={a}></Installcard> )
                 }
         </div>
     );

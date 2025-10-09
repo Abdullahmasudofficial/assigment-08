@@ -46,7 +46,7 @@ const Nav = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <a className="btn">Button</a>
+    <a className="btn text-white bg-[#632EE3]">Contribute</a>
   </div>
             </div>
             </div>
