@@ -7,6 +7,8 @@ const Apps = () => {
     const [search,setSearch]=useState('')
     const rulsofSearch=search.trim().toLocaleLowerCase()
     const searchedApps=rulsofSearch? apps.filter(app =>app.title.toLocaleLowerCase().includes(rulsofSearch)):apps
+
+    console.log(searchedApps)
     return (
         <div className='w-10/12 mx-auto'>
 

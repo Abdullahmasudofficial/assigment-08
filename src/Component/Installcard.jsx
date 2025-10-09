@@ -2,7 +2,7 @@ import React from 'react'
 import demoimg from '../assets/demo-app (1).webp'
 import { Download, Star } from 'lucide-react';
 
-const Installcard = ({a}) => {
+const Installcard = ({a,handleremoveFromLocalStorage}) => {
     return (
         <div className=''>
             <div className='bg-base-100 rounded my-3 gap-1 flex justify-between items-center px-4 py-2 '>
@@ -24,7 +24,7 @@ const Installcard = ({a}) => {
                 </div>
                 </div>
 
-                    <button className=' font-bold rounded text-white px-5 py-1 bg-[#00D390]'>Uninstall</button>
+                    <button onClick={()=>handleremoveFromLocalStorage(a.id)} className='btn font-bold rounded text-white px-5 py-1 bg-[#00D390]'>Uninstall</button>
                 </div>
         </div>
     );

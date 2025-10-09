@@ -5,7 +5,7 @@ import Installcard from '../Component/installcard';
 
 const Installation = () => {
     const [installation ,setInstallation]=useState([])
-    //  const {title}=installation  
+    const [sort,setSort]=useState('none')
     useEffect(()=>{
         const savedappsInLocalstorage=JSON.parse(localStorage.getItem('installation'))
 
@@ -14,6 +14,35 @@ const Installation = () => {
          
 
     },[])
+
+
+    const sortedFunction=(()=>{
+        if(sort === "low-to-high"){
+             return[...installation].sort((a,b)=> a.size -b.size)
+        }else if(sort ==="high-to-low"){
+             return[...installation].sort((a,b)=> b.size -a.size)
+        }
+
+        else{
+            return installation
+        }
+    })()
+
+
+
+        const handleremoveFromLocalStorage= id=>{
+        const data=JSON.parse(localStorage.getItem('installation'))
+       let newData=data.filter(d=> d.id !== id)
+
+       
+       setInstallation(newData)   
+
+
+        localStorage.setItem('installation',JSON.stringify(newData))
+
+    }
+
+
     return (
         <div className=' w-10/12 mx-auto'>
 
@@ -30,7 +59,22 @@ const Installation = () => {
                 <h1 className=' font-bold'>Apps Found ({installation.length})</h1>
 
 
-               <button >sort</button>
+
+
+               <label className='select select-bordered' >
+
+                <select  className=''
+               value={sort}
+               onChange={e=>setSort(e.target.value)} name="" id="">
+
+                <option value="none">Sort By Size</option>
+                <option value="low-to-high"> Low To High</option>
+                <option value="high-to-low">High To Low</option>
+
+               </select>
+
+               </label>
+
 
             </div>
 
@@ -46,7 +90,7 @@ const Installation = () => {
 
 
                 {
-                    installation.map(a => <Installcard a={a}></Installcard> )
+                    sortedFunction.map(a => <Installcard handleremoveFromLocalStorage={handleremoveFromLocalStorage}  a={a}></Installcard> )
                 }
         </div>
     );
