@@ -11,7 +11,7 @@ const AppError = () => {
                 <h1 className=' mt-5 font-semibold text-5xl' >OPPS!! APP NOT FOUND</h1>
                 <p className='text-gray-400 '>The App you are requesting is not found on our system.  please try another apps</p>
 
-                <NavLink to="installation" ><a className="mt-5 btn px-7 py-3  text-white bg-[#632EE3]">Go Back!</a></NavLink>
+                <NavLink to="/home" ><a className="mt-5 btn px-7 py-3  text-white bg-[#632EE3]">Go Back!</a></NavLink>
 
             </div>
         </div>

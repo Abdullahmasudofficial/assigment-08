@@ -36,7 +36,7 @@ const DisplayApps=apps.slice(0-8)
 
             
             <div className='flex items-center justify-center text-center my-5   '>
-                 <button className='text-white  px-10 btn bg-[#632EE3]' > <NavLink to='/apps'>Show All</NavLink> </button>
+                 <button className='text-white  px-10 btn bg-[linear-gradient(90deg,rgba(99,46,227,1)_0%,rgba(159,98,242,1)_100%)]' > <NavLink to='/apps'>Show All</NavLink> </button>
             </div>
         </div>
     );

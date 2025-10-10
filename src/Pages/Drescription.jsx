@@ -72,9 +72,9 @@ Swal.fire({
     
     return (
         <div className='w-10/12 space-y-9 mx-auto mt-7'>
-            <div className=' justify-normal items-center flex gap-x-6'>
-                <div className=' h-[250px]  w-[250px]'>
-                    <img className='  rounded'  src={image} alt="" />
+            <div className=' justify-normal items-center flex flex-col md:flex-row  gap-x-6'>
+                <div className='bg-white rounded-xl h-[250px]  w-[250px]'>
+                    <img className='  p-3 '  src={image} alt="" />
                 </div>
                 <div>
                     <div>
@@ -124,7 +124,7 @@ Swal.fire({
 
             <div className=' space-y-5'>
 
-                <div className=' bg-base-100 border-2 border-gray-400 rounded-xl p-3 h-96'>
+                <div className=' bg-base-100 border-2 border-gray-400 rounded-xl md:p-3 h-96'>
 
 <ResponsiveContainer width="100%" height="100%">
       <BarChart

@@ -20,10 +20,10 @@ const SingleAppsData = ({app}) => {
     <h2 className="card-title">{title}</h2>
     <div className="flex justify-between items-center   ">
       <div>
-        <p className="flex items-center gap-1 text-[#00D390] "><ArrowDownToLine /> <span className=' rounded bg-[#F1F5E8]'>  {downloads}</span> </p>
+        <p className="flex items-center gap-1 text-[#00D390] "><ArrowDownToLine /> <span className='px-2 font-bold rounded bg-[#F1F5E8]'>  {downloads}</span> </p>
       </div>
-     <div>
-       <p className="text-[#FF8811]  gap-1 flex items-end  text-end "> <Star /> <span className=' rounded bg-[#FFF0E1]'> {ratingAvg}</span> </p>
+     <div className=''>
+       <p className="text-[#FF8811]  gap-1 flex items-end  text-end "> <Star /> <span className='px-2 font-bold rounded bg-[#FFF0E1]'> {ratingAvg}</span> </p>
      </div>
      
     </div>
