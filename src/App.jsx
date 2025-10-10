@@ -1,3 +1,4 @@
+import { ToastContainer } from 'react-toastify'
 import './App.css'
 import Home from './Pages/Home'
 
@@ -9,6 +10,11 @@ function App() {
 
     <Home></Home>
 
+
+
+
+
+<ToastContainer></ToastContainer>
     </>
   )
 }

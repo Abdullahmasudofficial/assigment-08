@@ -10,7 +10,7 @@ const Nav = () => {
 
     <div className=' flex w-5 '>
         <img className=' w-full ' src={Logo} alt="" />
-        <NavLink to='/home'><a className=" text-[#632EE3] font-bold">HERO.IO</a></NavLink>
+        <NavLink to='/home'><a className=" text-transparent bg-clip-text bg-gradient-to-r from-[#632EE3] to-[#9F62F2] font-bold">HERO.IO</a></NavLink>
     </div>
   </div>
   <div className="navbar-center hidden lg:flex">

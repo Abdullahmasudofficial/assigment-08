@@ -7,6 +7,8 @@ import likedImg from '../assets/icon-review.png'
 import { Bar, BarChart, CartesianGrid, Legend, Rectangle, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import Swal from 'sweetalert2/dist/sweetalert2.js'
 import 'sweetalert2/dist/sweetalert2.min.css'
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 const Drescription = () => {
     const {id}=useParams()
@@ -31,6 +33,11 @@ const Drescription = () => {
  if(loading) return <div className=' text-center loader'></div>
 
     const handleLocalStorage=()=>{
+
+        // toast('insttalled The Apps')
+
+       
+
         
         const data=JSON.parse(localStorage.getItem('installation'))
        let newData=[]
@@ -53,7 +60,7 @@ const Drescription = () => {
 
 
 
-
+ toast( <div> {app.title} is Installed</div>)
  setDisabled(true);
 
 Swal.fire({
@@ -178,6 +185,8 @@ Swal.fire({
 
 
 
+           
+           <ToastContainer />
            
         </div>
     );

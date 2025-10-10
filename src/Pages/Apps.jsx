@@ -1,18 +1,28 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import useApps from '../Hooks/useCustomHook';
 import SingleAppsData from '../Component/SingleAppsData';
 import AppError from './AppError';
 import Spinner from '../Component/Spinner';
 
+
 const Apps = () => {
     const {apps,loading}=useApps()
     const [search,setSearch]=useState('')
+    const [spinner,setspinner]=useState(false)
     const rulsofSearch=search.trim().toLocaleLowerCase()
     const searchedApps=rulsofSearch? apps.filter(app =>app.title.toLocaleLowerCase().includes(rulsofSearch)):apps
     console.log(searchedApps)
 
 
-    if(searchedApps === searchedApps.title ) return  <p>hahaha</p> //<AppError></AppError>
+    useEffect(()=>{
+        setspinner(true)
+        const customSpinnertime=setTimeout(() => {
+            setspinner(false)
+            
+        }, 500);
+
+        return()=> clearTimeout(customSpinnertime)
+    },[search])
 
     return (
         <div className='w-10/12 mx-auto'>
@@ -39,7 +49,7 @@ const Apps = () => {
             </div>
 
 
-            {loading? <Spinner />:
+            {loading || spinner? <Spinner />:
 
             searchedApps.length===0?  (<AppError></AppError>):
 
