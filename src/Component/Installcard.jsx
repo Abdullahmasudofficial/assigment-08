@@ -1,5 +1,4 @@
 import React from 'react'
-import demoimg from '../assets/demo-app (1).webp'
 import { Download, Star } from 'lucide-react';
 
 const Installcard = ({a,handleremoveFromLocalStorage}) => {
@@ -7,7 +6,7 @@ const Installcard = ({a,handleremoveFromLocalStorage}) => {
         <div className=''>
             <div className='bg-base-100 rounded my-3 gap-1 flex justify-between items-center px-4 py-2 '>
                     <div className=' flex items-center gap-3 '>
-                <img className='rounded w-20' src={demoimg} alt="" />
+                <img className='rounded w-20' src={a.image} alt="" />
 
                 <div>
                     <h1 className='font-bold '>{a.title}</h1>

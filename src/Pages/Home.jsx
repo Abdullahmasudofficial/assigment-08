@@ -4,9 +4,10 @@ import HeroArea from '../Component/HeroArea';
 import SingleAppsData from '../Component/SingleAppsData';
 import useApps from '../Hooks/useCustomHook';
 import { NavLink } from 'react-router';
+import Spinner from '../Component/Spinner';
 
 const Home = () => {
-const {apps}=useApps() //,loading,error
+const {apps,loading}=useApps() //,error
 console.log(apps)
 const DisplayApps=apps.slice(0-8)
     
@@ -24,11 +25,14 @@ const DisplayApps=apps.slice(0-8)
 
 
 
-            <div  className='gap-5 w-10/12 mx-auto  grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
+            {
+                loading? <Spinner /> :
+                <div  className='gap-5 w-10/12 mx-auto  grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
                 {
                 DisplayApps.map((app)=> <SingleAppsData app={app}></SingleAppsData> )
             }
             </div>
+            }
 
             
             <div className='flex items-center justify-center text-center my-5   '>

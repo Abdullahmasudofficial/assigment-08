@@ -1,6 +1,6 @@
 [
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/sd2VRZrg/unnamed-2.webp",
     "title": "PhotoMaster",
     "companyName": "PixelWorks Inc.",
     "id": 1,
@@ -8,7 +8,7 @@
     "size": 45,
     "reviews": 3200,
     "ratingAvg": 4.6,
-    "downloads": 1200000,
+    "downloads": "1.2m",
     "ratings": [
       { "name": "1 star", "count": 120 },
       { "name": "2 star", "count": 200 },
@@ -18,7 +18,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/FbJHQpLV/unnamed-3.webp",
     "title": "TaskFlow",
     "companyName": "FlowSoft LLC",
     "id": 2,
@@ -26,7 +26,7 @@
     "size": 30,
     "reviews": 2100,
     "ratingAvg": 4.3,
-    "downloads": 800000,
+    "downloads": "0.8m",
     "ratings": [
       { "name": "1 star", "count": 80 },
       { "name": "2 star", "count": 150 },
@@ -36,7 +36,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/nNGY31Hp/unnamed-4.webp",
     "title": "FitBuddy",
     "companyName": "HealthWave",
     "id": 3,
@@ -44,7 +44,7 @@
     "size": 55,
     "reviews": 5000,
     "ratingAvg": 4.8,
-    "downloads": 2500000,
+    "downloads": "2.5m",
     "ratings": [
       { "name": "1 star", "count": 50 },
       { "name": "2 star", "count": 100 },
@@ -54,7 +54,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/qF44bjGd/unnamed-5.webp",
     "title": "MindSpace",
     "companyName": "CognitiveApps",
     "id": 4,
@@ -62,7 +62,7 @@
     "size": 25,
     "reviews": 1500,
     "ratingAvg": 4.4,
-    "downloads": 600000,
+    "downloads": "0.6m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 120 },
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/RTRgxwwC/unnamed-6.webp",
     "title": "LearnLang",
     "companyName": "Edutech Labs",
     "id": 5,
@@ -80,7 +80,7 @@
     "size": 60,
     "reviews": 4300,
     "ratingAvg": 4.7,
-    "downloads": 2100000,
+    "downloads": "2.1m",
     "ratings": [
       { "name": "1 star", "count": 70 },
       { "name": "2 star", "count": 130 },
@@ -90,7 +90,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/tpL7rmLy/unnamed-8.webp",
     "title": "BudgetEase",
     "companyName": "FinanceGen",
     "id": 6,
@@ -98,7 +98,7 @@
     "size": 28,
     "reviews": 2700,
     "ratingAvg": 4.5,
-    "downloads": 900000,
+    "downloads": "0.9m",
     "ratings": [
       { "name": "1 star", "count": 50 },
       { "name": "2 star", "count": 90 },
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/sJbhYLbd/unnamed-9.webp",
     "title": "WeatherWise",
     "companyName": "SkyNet Services",
     "id": 7,
@@ -116,7 +116,7 @@
     "size": 35,
     "reviews": 3800,
     "ratingAvg": 4.6,
-    "downloads": 1500000,
+    "downloads": "1.5m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 120 },
@@ -126,7 +126,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/sddT8hkf/unnamed-10.webp",
     "title": "TravelPro",
     "companyName": "WanderWorks",
     "id": 8,
@@ -134,7 +134,7 @@
     "size": 70,
     "reviews": 4600,
     "ratingAvg": 4.7,
-    "downloads": 2200000,
+    "downloads": "2.2m",
     "ratings": [
       { "name": "1 star", "count": 80 },
       { "name": "2 star", "count": 140 },
@@ -144,7 +144,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/XvRHyRN/unnamed-11.webp",
     "title": "CookBook",
     "companyName": "Foodie Tech",
     "id": 9,
@@ -152,7 +152,7 @@
     "size": 40,
     "reviews": 3100,
     "ratingAvg": 4.5,
-    "downloads": 1100000,
+    "downloads": "1.1m",
     "ratings": [
       { "name": "1 star", "count": 70 },
       { "name": "2 star", "count": 100 },
@@ -162,7 +162,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/Kz38wk7Z/unnamed-12.webp",
     "title": "NewsFlash",
     "companyName": "GlobalPress",
     "id": 10,
@@ -170,7 +170,7 @@
     "size": 22,
     "reviews": 2400,
     "ratingAvg": 4.2,
-    "downloads": 750000,
+    "downloads": "0.8m",
     "ratings": [
       { "name": "1 star", "count": 90 },
       { "name": "2 star", "count": 150 },
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/KxGD9R4B/unnamed-13.webp",
     "title": "MusicMax",
     "companyName": "MelodyLabs",
     "id": 11,
@@ -188,7 +188,7 @@
     "size": 65,
     "reviews": 5500,
     "ratingAvg": 4.8,
-    "downloads": 3000000,
+    "downloads": "3m",
     "ratings": [
       { "name": "1 star", "count": 50 },
       { "name": "2 star", "count": 90 },
@@ -198,7 +198,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/7czvDNM/unnamed-14.webp",
     "title": "ChatLink",
     "companyName": "TalkTech",
     "id": 12,
@@ -206,7 +206,7 @@
     "size": 50,
     "reviews": 4200,
     "ratingAvg": 4.6,
-    "downloads": 1800000,
+    "downloads": "1.8m",
     "ratings": [
       { "name": "1 star", "count": 40 },
       { "name": "2 star", "count": 100 },
@@ -216,7 +216,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/C5KDK15B/unnamed-15.webp",
     "title": "BookShelf",
     "companyName": "ReadMore Ltd.",
     "id": 13,
@@ -224,7 +224,7 @@
     "size": 48,
     "reviews": 2800,
     "ratingAvg": 4.4,
-    "downloads": 900000,
+    "downloads": "0.9m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 120 },
@@ -234,7 +234,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/ccJR5FQp/unnamed-17.webp",
     "title": "SleepWell",
     "companyName": "RestfulTech",
     "id": 14,
@@ -242,7 +242,7 @@
     "size": 27,
     "reviews": 2000,
     "ratingAvg": 4.3,
-    "downloads": 650000,
+    "downloads": "0.65m",
     "ratings": [
       { "name": "1 star", "count": 80 },
       { "name": "2 star", "count": 140 },
@@ -252,7 +252,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/8DJz65QL/unnamed-18.webp",
     "title": "GameSphere",
     "companyName": "FunPlay Studios",
     "id": 15,
@@ -260,7 +260,7 @@
     "size": 120,
     "reviews": 7000,
     "ratingAvg": 4.9,
-    "downloads": 5000000,
+    "downloads": "5m",
     "ratings": [
       { "name": "1 star", "count": 30 },
       { "name": "2 star", "count": 60 },
@@ -270,7 +270,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/7czvDNM/unnamed-14.webp",
     "title": "ArtSketch",
     "companyName": "DesignFlow",
     "id": 16,
@@ -278,7 +278,7 @@
     "size": 50,
     "reviews": 2600,
     "ratingAvg": 4.5,
-    "downloads": 900000,
+    "downloads": "0.9m",
     "ratings": [
       { "name": "1 star", "count": 70 },
       { "name": "2 star", "count": 110 },
@@ -288,7 +288,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/sd2VRZrg/unnamed-2.webp",
     "title": "TranslateNow",
     "companyName": "LinguaTech",
     "id": 17,
@@ -296,7 +296,7 @@
     "size": 34,
     "reviews": 3300,
     "ratingAvg": 4.4,
-    "downloads": 1000000,
+    "downloads": "1m",
     "ratings": [
       { "name": "1 star", "count": 50 },
       { "name": "2 star", "count": 120 },
@@ -306,7 +306,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/FbJHQpLV/unnamed-3.webp",
     "title": "MapGuide",
     "companyName": "GeoNavigate Inc.",
     "id": 18,
@@ -314,7 +314,7 @@
     "size": 80,
     "reviews": 3900,
     "ratingAvg": 4.6,
-    "downloads": 1400000,
+    "downloads": "1.4m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 120 },
@@ -324,7 +324,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/nNGY31Hp/unnamed-4.webp",
     "title": "SafeVault",
     "companyName": "SecureSoft",
     "id": 19,
@@ -332,7 +332,7 @@
     "size": 38,
     "reviews": 2500,
     "ratingAvg": 4.4,
-    "downloads": 800000,
+    "downloads": "0.8m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 100 },
@@ -342,15 +342,15 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/qF44bjGd/unnamed-5.webp",
     "title": "QRScanner",
     "companyName": "ScanTech",
     "id": 20,
-    "description": "Scan QR & barcodes instantly.",
+    "description": "Scan QR & barcodes instantly Scan QR &  barcodes Scan QR & barcodes Scan QR &  barcodes instantly.Scan QR & barcodes instantly Scan QR &  barcodes instantly.Scan QR & barcodes instantly Scan QR &  barcodes instantly.Scan QR & barcodes instantly Scan QR &  barcodes instantly.Scan QR & barcodes instantly Scan QR &  barcodes instantly. instantly.",
     "size": 15,
     "reviews": 1800,
     "ratingAvg": 4.1,
-    "downloads": 500000,
+    "downloads": "0.5m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 100 },
@@ -360,7 +360,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/RTRgxwwC/unnamed-6.webp",
     "title": "LanguageKid",
     "companyName": "KidLearn",
     "id": 21,
@@ -368,7 +368,7 @@
     "size": 50,
     "reviews": 2200,
     "ratingAvg": 4.3,
-    "downloads": 750000,
+    "downloads": "0.75m",
     "ratings": [
       { "name": "1 star", "count": 70 },
       { "name": "2 star", "count": 140 },
@@ -378,7 +378,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/tpL7rmLy/unnamed-8.webp",
     "title": "ExpenseTrack",
     "companyName": "MoneyWise",
     "id": 22,
@@ -386,7 +386,7 @@
     "size": 30,
     "reviews": 2600,
     "ratingAvg": 4.2,
-    "downloads": 900000,
+    "downloads": "0.9m",
     "ratings": [
       { "name": "1 star", "count": 80 },
       { "name": "2 star", "count": 130 },
@@ -396,7 +396,7 @@
     ]
   },
   {
-    "image": "https://www.flaticon.com/free-icon/mobile-app_1085828",
+    "image": "https://i.ibb.co.com/tpL7rmLy/unnamed-8.webp",
     "title": "DietPlanner",
     "companyName": "NutriTech",
     "id": 23,
@@ -404,7 +404,7 @@
     "size": 42,
     "reviews": 3000,
     "ratingAvg": 4.5,
-    "downloads": 1000000,
+    "downloads": "1m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 110 },
@@ -414,7 +414,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/sJbhYLbd/unnamed-9.webp",
     "title": "PhotoFilter",
     "companyName": "PicMagic",
     "id": 24,
@@ -422,7 +422,7 @@
     "size": 28,
     "reviews": 2700,
     "ratingAvg": 4.4,
-    "downloads": 850000,
+    "downloads": "0.85m",
     "ratings": [
       { "name": "1 star", "count": 80 },
       { "name": "2 star", "count": 120 },
@@ -432,7 +432,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/sddT8hkf/unnamed-10.webp",
     "title": "StockWatch",
     "companyName": "InvestPro",
     "id": 25,
@@ -440,7 +440,7 @@
     "size": 33,
     "reviews": 2900,
     "ratingAvg": 4.3,
-    "downloads": 950000,
+    "downloads": "0.95m",
     "ratings": [
       { "name": "1 star", "count": 90 },
       { "name": "2 star", "count": 120 },
@@ -450,7 +450,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/XvRHyRN/unnamed-11.webp",
     "title": "LanguagePro",
     "companyName": "LinguaX",
     "id": 26,
@@ -458,7 +458,7 @@
     "size": 55,
     "reviews": 3400,
     "ratingAvg": 4.5,
-    "downloads": 1100000,
+    "downloads": "1.1m",
     "ratings": [
       { "name": "1 star", "count": 60 },
       { "name": "2 star", "count": 120 },
@@ -468,7 +468,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/Kz38wk7Z/unnamed-12.webp",
     "title": "DocScanner",
     "companyName": "ScanPlus",
     "id": 27,
@@ -476,7 +476,7 @@
     "size": 20,
     "reviews": 2300,
     "ratingAvg": 4.2,
-    "downloads": 700000,
+    "downloads": "0.7m",
     "ratings": [
       { "name": "1 star", "count": 70 },
       { "name": "2 star", "count": 110 },
@@ -486,7 +486,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/sd2VRZrg/unnamed-2.webp",
     "title": "HabitTrack",
     "companyName": "BetterYou",
     "id": 28,
@@ -494,7 +494,7 @@
     "size": 18,
     "reviews": 3200,
     "ratingAvg": 4.3,
-    "downloads": 900000,
+    "downloads": "0.9m",
     "ratings": [
       { "name": "1 star", "count": 80 },
       { "name": "2 star", "count": 140 },
@@ -504,7 +504,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/7czvDNM/unnamed-14.webp",
     "title": "VideoEdit",
     "companyName": "MovieLab",
     "id": 29,
@@ -512,7 +512,7 @@
     "size": 75,
     "reviews": 4800,
     "ratingAvg": 4.7,
-    "downloads": 2000000,
+    "downloads": "2m",
     "ratings": [
       { "name": "1 star", "count": 50 },
       { "name": "2 star", "count": 120 },
@@ -522,7 +522,7 @@
     ]
   },
   {
-    "image": "https://applypixels.com/resource/ios-14-app-icon",
+    "image": "https://i.ibb.co.com/KxGD9R4B/unnamed-13.webp",
     "title": "NewsDigest",
     "companyName": "Briefly",
     "id": 30,
@@ -530,7 +530,7 @@
     "size": 26,
     "reviews": 2600,
     "ratingAvg": 4.2,
-    "downloads": 800000,
+    "downloads": "0.8m",
     "ratings": [
       { "name": "1 star", "count": 80 },
       { "name": "2 star", "count": 140 },

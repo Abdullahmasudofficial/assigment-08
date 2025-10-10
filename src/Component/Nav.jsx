@@ -15,13 +15,13 @@ const Nav = () => {
         tabIndex={0}
         className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
         <li>
-          <NavLink to='/'>Home</NavLink>
+          <NavLink className={({ isActive }) => isActive ? 'text-[#632EE3] font-bold underline' : 'text-gray-600'} to='/'>Home</NavLink>
         </li>
          <li>
-          <NavLink to='/apps'>Apps</NavLink>
+          <NavLink className={({ isActive }) => isActive ? 'text-[#632EE3] font-bold underline' : 'text-gray-600'} to='/apps'>Apps</NavLink>
         </li>
         <li>
-          <NavLink to='/installation'>Installation</NavLink>
+          <NavLink className={({ isActive }) => isActive ? 'text-[#632EE3] font-bold underline' : 'text-gray-600'} to='/installation'>Installation</NavLink>
         </li>
         
         
@@ -29,19 +29,19 @@ const Nav = () => {
     </div>
     <div className=' flex w-5 '>
         <img className=' w-full ' src={Logo} alt="" />
-        <a className=" text-[#632EE3] font-bold">HERO.IO</a>
+        <NavLink to='/home'><a className=" text-[#632EE3] font-bold">HERO.IO</a></NavLink>
     </div>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
        <li>
-          <NavLink to='/'>Home</NavLink>
+          <NavLink className={({ isActive }) => isActive ? 'text-[#632EE3] font-bold underline' : 'text-gray-600'} to='/'>Home</NavLink>
         </li>
          <li>
-          <NavLink to='/apps'>Apps</NavLink>
+          <NavLink className={({ isActive }) => isActive ? 'text-[#632EE3] font-bold underline' : 'text-gray-600'} to='/apps'>Apps</NavLink>
         </li>
         <li>
-          <NavLink to='/installation'>Installation</NavLink>
+          <NavLink className={({ isActive }) => isActive ? 'text-[#632EE3] font-bold underline' : 'text-gray-600'} to='/installation'>Installation</NavLink>
         </li>
     </ul>
   </div>

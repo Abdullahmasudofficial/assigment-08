@@ -2,19 +2,21 @@ import React, { useState } from 'react';
 import useApps from '../Hooks/useCustomHook';
 import SingleAppsData from '../Component/SingleAppsData';
 import AppError from './AppError';
+import Spinner from '../Component/Spinner';
 
 const Apps = () => {
-    const {apps}=useApps()
+    const {apps,loading}=useApps()
     const [search,setSearch]=useState('')
     const rulsofSearch=search.trim().toLocaleLowerCase()
     const searchedApps=rulsofSearch? apps.filter(app =>app.title.toLocaleLowerCase().includes(rulsofSearch)):apps
     console.log(searchedApps)
 
 
-    if(searchedApps === "nul") return <AppError></AppError>
+    if(searchedApps === searchedApps.title ) return  <p>hahaha</p> //<AppError></AppError>
 
     return (
         <div className='w-10/12 mx-auto'>
+
 
             <div className='my-5 text-center'>
                 <h1 className='font-bold my-4 text-5xl'>Our All Applications</h1>
@@ -22,9 +24,9 @@ const Apps = () => {
             </div>
 
 
-            <div className='my-2 flex justify-between items-center'>
+            <div className='my-5 flex justify-between items-center'>
 
-                <h1 className=' font-bold'>Apps Found ({searchedApps.length})</h1>
+                <h1 className=' font-bold'> ( {searchedApps.length} ) Apps Found</h1>
 
 
                <label className='input'>
@@ -37,11 +39,25 @@ const Apps = () => {
             </div>
 
 
+            {loading? <Spinner />:
+
+            searchedApps.length===0?  (<AppError></AppError>):
+
 
             
-          <div  className='gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
-                { searchedApps.map((app)=> <SingleAppsData app={app}></SingleAppsData> ) }
-            </div>
+           ( <div  className='gap-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4'>
+                {searchedApps.map((app)=> <SingleAppsData key={app.id} app={app}></SingleAppsData> ) }
+            </div>)
+            
+            
+            
+            
+            }
+
+
+
+            
+          
         </div>
     );
 };

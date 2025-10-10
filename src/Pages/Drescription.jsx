@@ -1,25 +1,48 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { NavLink, useParams } from 'react-router';
 import useApps from '../Hooks/useCustomHook';
 import downloadImg from '../assets/icon-downloads.png'
 import strImg from '../assets/icon-ratings.png'
 import likedImg from '../assets/icon-review.png'
 import { Bar, BarChart, CartesianGrid, Legend, Rectangle, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
-
+import Swal from 'sweetalert2/dist/sweetalert2.js'
+import 'sweetalert2/dist/sweetalert2.min.css'
 
 const Drescription = () => {
     const {id}=useParams()
+    const [disabled, setDisabled] = useState(false);
     const {apps,loading}=useApps() //error
     const app=apps.find((a)=>String(a.id) === id)
-    if(loading) return <p>loading......</p>
+   
 
+    
+ useEffect(() => {
+    if (!app) return;
+
+    const installedApps = JSON.parse(localStorage.getItem('installation')) || [];
+    const isInstalled = installedApps.find(a => a.id === app.id);
+
+    if (isInstalled) {
+        setDisabled(true);
+    }
+}, [app]);
+
+
+ if(loading) return <div className=' text-center loader'></div>
 
     const handleLocalStorage=()=>{
+        
         const data=JSON.parse(localStorage.getItem('installation'))
        let newData=[]
 
         if(data){
-           newData=[...data,app]
+            const alreadyInstalled=data.find(d=> d.id=== app.id)
+           if( !alreadyInstalled){
+            newData=[...data,app]
+           }
+           else{
+            newData=[...data]
+           }
           
         } else{
             newData.push(app)
@@ -28,20 +51,30 @@ const Drescription = () => {
 
         localStorage.setItem('installation',JSON.stringify(newData))
 
+
+
+
+ setDisabled(true);
+
+Swal.fire({
+  title: "Good job!",
+  text: "Installed the App!",
+  icon: "success"
+});
     }
 
 
 
 
 
-    const {title,companyName,reviews,ratingAvg,downloads,size,description}=app || {}
+    const {title,companyName,reviews,ratingAvg,downloads,size,description,image}=app || {}
 
     
     return (
-        <div className='w-10/12 mx-auto mt-7'>
-            <div className='flex gap-x-6'>
-                <div className='h-[350px]  w-[350px]'>
-                    <img className=' rounded'  src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp" alt="" />
+        <div className='w-10/12 space-y-9 mx-auto mt-7'>
+            <div className=' justify-normal items-center flex gap-x-6'>
+                <div className=' h-[250px]  w-[250px]'>
+                    <img className='  rounded'  src={image} alt="" />
                 </div>
                 <div>
                     <div>
@@ -68,9 +101,22 @@ const Drescription = () => {
                         </div>
 
 
-                         <button onClick={handleLocalStorage} className={`btn mt-4 font-bold text-sm  py-1 text-white rounded  bg-[#00D390]`}>Install Now (<span>{size}</span> MB)</button> 
+                         <button onClick={handleLocalStorage} disabled={disabled} className={` btn mt-4 font-bold text-sm  py-1 text-white rounded ${disabled ? "bg-gray-400" : "bg-[#00D390]"}`}>
+                            
+                            {disabled?"Installed":  `Install Now (${size} MB) ` } 
+                            
+                            </button> 
 
                     </div>
+
+
+                     
+
+
+
+
+
+
                 </div>
                  
             </div>

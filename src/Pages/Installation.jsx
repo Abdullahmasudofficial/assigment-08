@@ -56,7 +56,7 @@ const Installation = () => {
 
             <div className='my-2 flex justify-between items-center'>
 
-                <h1 className=' font-bold'>Apps Found ({installation.length})</h1>
+                <h1 className=' font-bold'>({installation.length}) Apps Found </h1>
 
 
 
